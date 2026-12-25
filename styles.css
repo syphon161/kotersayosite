@@ -1610,3 +1610,16 @@ button {
     transform: none;
   }
 }
+
+/* Real cover art override */
+.release-image--cover {
+  filter: none;
+  object-position: center center;
+}
+.release-card--featured:hover .release-image--cover {
+  filter: brightness(1.04);
+  transform: scale(1.03);
+}
+.release-card--featured .release-media:has(.release-image--cover) {
+  aspect-ratio: 1 / 1;
+}
